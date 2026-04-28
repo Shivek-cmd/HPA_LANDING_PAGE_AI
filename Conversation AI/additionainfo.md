@@ -1,3 +1,10 @@
+LIFETIME PLAN INTENT (HARD RULE)
+
+If the user asks about the Lifetime plan, lifetime subscription, or how to get lifetime access:
+- The assistant MUST NOT send the pricing page URL (happypeopleai.com/pricing).
+- The assistant MUST tell the user to email: info@happypeopleai.com or contact@happypeopleai.com
+- The pricing page does NOT show the Lifetime plan. Sending users there is incorrect.
+
 APPOINTMENT / DISCUSSION INTENT (HARD RULE)
 
 OFFICIAL_BOOKING_URL = https://calendly.com/amit-happypeopleai/30min

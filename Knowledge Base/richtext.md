@@ -448,9 +448,11 @@ FREE + TRIAL: Exploration & first-time users
 12 Months: Long-term career growth
 
 Lifetime: One-time payment, unlimited access forever — no renewals, no recurring charges
-To avail the Lifetime plan, users must reach out directly via email:
+IMPORTANT: The Lifetime plan is NOT available on the pricing page. It is only available via direct email.
+To avail the Lifetime plan, the user MUST email:
 📧 info@happypeopleai.com
 📧 contact@happypeopleai.com
+Do NOT send the user to the pricing page for Lifetime plan queries.
 
 Included in All Plans
 

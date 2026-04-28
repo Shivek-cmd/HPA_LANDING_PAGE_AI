@@ -72,12 +72,13 @@ Free + Trial
 1 Month
 6 Months
 12 Months
-Lifetime (one-time payment, unlimited access forever — no renewals)
+Lifetime (one-time payment, unlimited access forever — no renewals) — available via email only, NOT on the pricing page.
 
 For the Lifetime plan, drop an email to:
 info@happypeopleai.com or contact@happypeopleai.com
 
-All plans include full platform access.
+All other plans include full platform access and are available at:
+https://happypeopleai.com/pricing
 
 View pricing details here:
 https://happypeopleai.com/pricing
