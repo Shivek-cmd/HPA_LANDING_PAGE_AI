@@ -72,6 +72,10 @@ Free + Trial
 1 Month
 6 Months
 12 Months
+Lifetime (one-time payment, unlimited access forever — no renewals)
+
+For the Lifetime plan, drop an email to:
+info@happypeopleai.com or contact@happypeopleai.com
 
 All plans include full platform access.
 
@@ -120,7 +124,16 @@ See how it works:
 https://happypeopleai.com/
 
 26. Does RiseON work on mobile?
-Yes. RiseON is fully accessible across desktop and mobile devices.
+Yes. RiseON is fully accessible across desktop and mobile devices. The RiseON Android app is live on the Google Play Store. An iOS app is coming soon.
+
+Download the Android app here:
+https://play.google.com/store/apps/details?id=com.happypeopleai.riseonsuite
+
+36. Is there a RiseON mobile app?
+Yes. The RiseON Android app is available on the Google Play Store. An iOS app is coming soon.
+
+Download here:
+https://play.google.com/store/apps/details?id=com.happypeopleai.riseonsuite
 
 27.  Can recruiters interact with my profile without me being online?
 Yes. Profile IQ works even when you are offline, allowing recruiters to get instant answers at any time.
@@ -166,3 +179,11 @@ Yes. RiseON offers a FREE + Trial plan with no credit card required, giving you 
 
 View plans here:
 https://happypeopleai.com/pricing
+
+37. Can I talk to someone / book a session / discuss my career?
+Yes. You can book a free 1:1 session with a RiseON career expert directly here:
+https://calendly.com/amit-happypeopleai/30min
+
+38. How do I book an appointment with RiseON?
+Schedule a session with our career expert here:
+https://calendly.com/amit-happypeopleai/30min

@@ -73,13 +73,20 @@ Instant profile creation
 
 Works on desktop & mobile
 
+Mobile App
+
+RiseON Android App — Live on Google Play Store
+🔗 https://play.google.com/store/apps/details?id=com.happypeopleai.riseonsuite
+
+iOS App Store — Coming Soon
+
 Core Platform Capabilities (Inherited by All Tools)
 
 AI-driven personalization
 
 Profile-linked contextual intelligence
 
-Cross-device accessibility
+Cross-device accessibility (web, Android app)
 
 Unified dashboard integration
 
@@ -353,6 +360,17 @@ Dashboard integration
 
 Optional human counselling
 
+Book a Human Counselling Session
+
+For users who want to speak directly with a career expert, schedule a 1:1 session here:
+🔗 https://calendly.com/amit-happypeopleai/30min
+
+Use this link when the user wants to:
+- Discuss their career situation
+- Talk to someone / get personal advice
+- Book a session or appointment
+- Ask about human counselling
+
 Learning & Resources
 
 🎥 RiseON YouTube Learning Resources
@@ -428,6 +446,11 @@ FREE + TRIAL: Exploration & first-time users
 6 Months: Structured job search & prep
 
 12 Months: Long-term career growth
+
+Lifetime: One-time payment, unlimited access forever — no renewals, no recurring charges
+To avail the Lifetime plan, users must reach out directly via email:
+📧 info@happypeopleai.com
+📧 contact@happypeopleai.com
 
 Included in All Plans
 
